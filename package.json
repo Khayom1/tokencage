@@ -4,11 +4,11 @@
   "description": "Zero-dependency prefixed opaque API keys, checksum inspection, peppered hashing, rotation and scoped token records for Node.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/draarivpatel-ui/tokencage.git"
+    "url": "git+https://github.com/Khayom1/tokencage.git"
   },
-  "homepage": "https://github.com/draarivpatel-ui/tokencage#readme",
+  "homepage": "https://github.com/Khayom1/tokencage#readme",
   "bugs": {
-    "url": "https://github.com/draarivpatel-ui/tokencage/issues"
+    "url": "https://github.com/Khayom1/tokencage/issues"
   },
   "type": "module",
   "main": "./dist/index.cjs",
